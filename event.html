@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify | Event Management</title>
+    <link rel="stylesheet" href="stylu.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">Event<span>ify.</span></div>
+
+            <nav class="navbar">
+                <button onclick="document.getElementById('home').scrollIntoView()">Home</button>
+                <button onclick="document.getElementById('events').scrollIntoView()">Events</button>
+                <button onclick="document.getElementById('services').scrollIntoView()">Services</button>
+                <button onclick="document.getElementById('about').scrollIntoView()">About</button>
+                <button onclick="document.getElementById('contact').scrollIntoView()">Contact</button>
+            </nav>
+
+            <button class="header-button" onclick="document.getElementById('contact').scrollIntoView()">Book Now</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-tag">MAKE EVERY MOMENT SPECIAL</p>
+
+                <h1>Creating Events.<br>Making <span>Memories.</span></h1>
+
+                <p class="hero-description">
+                    From beautiful weddings to unforgettable parties,
+                    we turn your special moments into extraordinary experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-button" onclick="document.getElementById('events').scrollIntoView({behavior:'smooth'})">
+                        Explore Events
+                    </button>
+
+                    <button class="outline-button" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                        Plan Your Event
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>250+</h3>
+                        <p>Events Organized</p>
+                    </div>
+
+                    <div>
+                        <h3>150+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+
+                    <div>
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1000" alt="Beautiful event decoration">
+                <div class="image-card">
+                    <span>✨</span>
+                    <div>
+                        <strong>Perfect Moments</strong>
+                        <p>Beautifully planned for you</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="events-section" id="events">
+            <div class="section-heading">
+                <p class="section-tag">DISCOVER EXPERIENCES</p>
+                <h2>Upcoming Events</h2>
+                <p>Find your next unforgettable experience with us.</p>
+            </div>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Wedding celebration">
+                        <span class="event-category">WEDDING</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">15 JANUARY 2027</p>
+                        <h3>Royal Wedding Celebration</h3>
+                        <p class="event-description">A beautiful wedding experience with elegant decorations and unforgettable memories.</p>
+                        <div class="event-details">
+                            <span>📍 Chandigarh</span>
+                            <span>₹25,000+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800" alt="Birthday party">
+                        <span class="event-category">BIRTHDAY</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">22 JANUARY 2027</p>
+                        <h3>Birthday Bash</h3>
+                        <p class="event-description">Celebrate your special day with colourful decorations, music and fun activities.</p>
+                        <div class="event-details">
+                            <span>📍 Rajpura</span>
+                            <span>₹8,000+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800" alt="Music concert">
+                        <span class="event-category">MUSIC</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">05 FEBRUARY 2027</p>
+                        <h3>Live Music Festival</h3>
+                        <p class="event-description">Enjoy amazing music, live performances and a night full of entertainment.</p>
+                        <div class="event-details">
+                            <span>📍 Mohali</span>
+                            <span>₹1,500+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800" alt="Corporate event">
+                        <span class="event-category">CORPORATE</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">12 FEBRUARY 2027</p>
+                        <h3>Business Conference</h3>
+                        <p class="event-description">Professional corporate events designed for networking and business growth.</p>
+                        <div class="event-details">
+                            <span>📍 Chandigarh</span>
+                            <span>₹15,000+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Anniversary celebration">
+                        <span class="event-category">ANNIVERSARY</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">20 FEBRUARY 2027</p>
+                        <h3>Anniversary Celebration</h3>
+                        <p class="event-description">Celebrate love with romantic decorations and a beautiful atmosphere.</p>
+                        <div class="event-details">
+                            <span>📍 Patiala</span>
+                            <span>₹10,000+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=800" alt="Private party">
+                        <span class="event-category">PRIVATE PARTY</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-date">28 FEBRUARY 2027</p>
+                        <h3>Luxury Private Party</h3>
+                        <p class="event-description">Enjoy a stylish private celebration with custom themes and premium arrangements.</p>
+                        <div class="event-details">
+                            <span>📍 Zirakpur</span>
+                            <span>₹12,000+</span>
+                        </div>
+                        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Event</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="section-heading">
+                <p class="section-tag">WHAT WE DO</p>
+                <h2>Our Services</h2>
+                <p>Everything you need to make your event successful.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Planning</h3>
+                    <p>Beautiful wedding arrangements, decorations and complete event coordination.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎂</div>
+                    <h3>Birthday Parties</h3>
+                    <p>Creative birthday themes, cakes, decorations and entertainment.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎤</div>
+                    <h3>Corporate Events</h3>
+                    <p>Professional conferences, meetings, product launches and business events.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎵</div>
+                    <h3>Music Festivals</h3>
+                    <p>Exciting music events, stage setup, sound systems and live entertainment.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900" alt="Elegant event setup">
+            </div>
+
+            <div class="about-content">
+                <p class="section-tag">ABOUT EVENTIFY</p>
+                <h2>We Make Your Special Moments Extraordinary</h2>
+                <p>
+                    At Eventify, we believe every celebration deserves to be special.
+                    Our team works with creativity, passion and attention to detail
+                    to make your events memorable.
+                </p>
+
+                <div class="about-points">
+                    <p>✓ Creative event decoration</p>
+                    <p>✓ Professional event planners</p>
+                    <p>✓ Affordable packages</p>
+                    <p>✓ Complete event management</p>
+                </div>
+
+                <button class="primary-button" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                    Contact Our Team
+                </button>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="contact-content">
+                <p class="section-tag">LET'S PLAN SOMETHING AMAZING</p>
+                <h2>Ready to Make Your Event Special?</h2>
+                <p>Tell us about your dream event. We would love to make it happen.</p>
+
+                <div class="contact-box">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <div>
+                            <strong>Email Us</strong>
+                            <p>hello@eventify.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <div>
+                            <strong>Call Us</strong>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <strong>Our Location</strong>
+                            <p>Chandigarh, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="contact-button" onclick="alert('Thank you for choosing Eventify! Please contact us by phone or email.')">
+                    Get In Touch
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Event<span>ify.</span></h2>
+                <p>Making every celebration beautiful, memorable and extraordinary.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <button onclick="document.getElementById('home').scrollIntoView()">Home</button>
+                <button onclick="document.getElementById('events').scrollIntoView()">Events</button>
+                <button onclick="document.getElementById('services').scrollIntoView()">Services</button>
+                <button onclick="document.getElementById('about').scrollIntoView()">About</button>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>hello@eventify.com</p>
+                <p>+91 98765 43210</p>
+                <p>Chandigarh, India</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Eventify. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
